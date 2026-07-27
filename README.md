@@ -212,9 +212,9 @@ Or set the environment variable:
 NEXT_PUBLIC_CONTRACT_ID=YOUR_DEPLOYED_CONTRACT_ID
 ```
 
-### Contract Address Placeholder
+### Smart Contract Address 
 ```
-CONTRACT_ID_TO_BE_PROVIDED
+CB465Z77EA4FKVDEQFAKPPTRTCAS4GTF7BRAKAHJKHJ3YHON33SHLF6H
 ```
 
 ### Example Transaction Hash Placeholder
